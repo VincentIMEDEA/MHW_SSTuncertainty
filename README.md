@@ -27,7 +27,7 @@ Matlab. Tested with versions 2022b and 2025b.
 
 ## Usage
 
-1. Download all included Test Data/.
+1. Download all .m and the Data/ folder with a small dataset test.
 2. Run `Main_ReadMHW.m`.
 
 ## Output
